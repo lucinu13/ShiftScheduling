@@ -174,8 +174,7 @@ tests/              unit tests
 ## Background and authors
 
 Originally developed as the final project of the Artificial Intelligence course
-(BSc Computer Engineering, Universitat de Barcelona, 2025-26) by Ana Blanco,
-Lucía Nuez, Francesc Curto and Pau Llurba. This repository is a cleaned-up and
+(BSc Computer Engineering, Universitat de Barcelona, 2025-26) by Lucía Nuez and three students more. This repository is a cleaned-up and
 extended version: a single shared problem model and objective for all methods,
 an admissible A\* heuristic with correct state merging, a Q-learning reward
 aligned with the objective, elitism in the genetic algorithm, an exact
