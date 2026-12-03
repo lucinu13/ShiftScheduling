@@ -1,0 +1,4 @@
+# The solvers only need the Python standard library (3.9+).
+# Optional extras:
+scipy>=1.9        # exact MILP reference solver (shift_scheduling/exact.py)
+matplotlib>=3.4   # convergence plot in `python main.py benchmark`
